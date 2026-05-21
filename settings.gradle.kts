@@ -24,3 +24,4 @@ dependencyResolutionManagement {
 
 rootProject.name = "no-scroll"
 include(":app")
+include(":app")
